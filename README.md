@@ -15,4 +15,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
+## Array
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0074-search-a-2d-matrix) |
+## Binary Search
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0074-search-a-2d-matrix) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
