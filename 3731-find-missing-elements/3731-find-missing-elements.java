@@ -11,14 +11,9 @@ class Solution {
             min = Math.min(min, num);
         }
 
-        int idx = 0;
-
         for(int i=min; i <= max; i++){
             if( !set.contains(i) ){
                 list.add(i);
-            }
-            else{
-                idx++;
             }
         }
         return list;
