@@ -64,4 +64,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Linked List
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0024-swap-nodes-in-pairs) |
+## Recursion
+|  |
+| ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0024-swap-nodes-in-pairs) |
 <!---LeetCode Topics End-->
