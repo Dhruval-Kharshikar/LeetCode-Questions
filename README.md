@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1552-magnetic-force-between-two-balls](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3731-find-missing-elements](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3731-find-missing-elements) |
 ## Counting Sort
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3731-find-missing-elements) |
 ## Stack
 |  |
