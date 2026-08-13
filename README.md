@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Sorting
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 ## Greedy
 |  |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
 ## Sliding Window
 |  |
@@ -114,4 +117,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
