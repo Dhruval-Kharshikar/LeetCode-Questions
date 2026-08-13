@@ -20,7 +20,7 @@ class Solution {
                     left = mid + 1;
                 }else{
 
-                    if(nums[right] == nums[left]) right--;
+                    if(nums[right] == nums[mid]) right--;
                     else right = mid  - 1;
                 }
             }
