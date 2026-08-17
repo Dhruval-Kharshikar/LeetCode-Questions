@@ -28,7 +28,7 @@ class Solution {
         // int last = nums[0];
 
         for(int ele : nums){
-            count += Math.ceil((double) ele/mid);
+            count += ((ele + mid-1)/mid);
         }
         return count <= n;
     }
