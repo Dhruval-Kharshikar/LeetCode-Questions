@@ -5,13 +5,24 @@ class Solution {
         int m = mat[0].length;
         int sum = 0;
 
-        for(int i=0; i<n; i++){
-            for(int j=0; j<m; j++){
-                if(i == j || i + j == m- 1){
-                    sum += mat[i][j];
-                }
-            }
+        if(n == 1) return mat[0][0];
+
+        int i=0;
+        int j=0;
+        while(i<n){
+            sum+= mat[i][j];
+            i++;
+            j++;
         }
+        j = 0;
+        i -=1;
+        while(i>=0){
+            sum+= mat[i][j];
+            i--;
+            j++;
+        }
+
+        if(n%2!=0) sum -= mat[n/2][n/2];
         return sum;
     }
 }
