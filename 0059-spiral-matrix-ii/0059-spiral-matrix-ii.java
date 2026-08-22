@@ -14,7 +14,6 @@ class Solution {
 
             if(direction == 1){
                 mat[i][j] = count;
-                System.out.println(mat[i][j]);
                 if(j == lastrow){
                     direction = 2;
                     i++;
@@ -25,7 +24,6 @@ class Solution {
             }
             else if(direction == 2){
                 mat[i][j] = count;
-                System.out.println(mat[i][j]);
                 if(i == lastrow){
                     direction = 3;
                     j--;
@@ -36,7 +34,6 @@ class Solution {
             }
             else if(direction == 3){
                 mat[i][j] = count;
-                System.out.println(mat[i][j]);
                 if(j == firstrow){
                     direction = 4;
                     i--;
@@ -47,7 +44,6 @@ class Solution {
             }
             else if(direction == 4){
                 mat[i][j] = count;
-                System.out.println(mat[i][j]);
                 if(i == firstrow+1){
                     direction = 1;
                     firstrow++;
