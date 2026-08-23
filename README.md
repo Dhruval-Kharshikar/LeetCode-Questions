@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0049-group-anagrams) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1927-sum-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1927-sum-game) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Sorting
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
+| [1927-sum-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1927-sum-game) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
 ## Prefix Sum
 |  |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
 | [0258-add-digits](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0258-add-digits) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
+| [1927-sum-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1927-sum-game) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Enumeration
@@ -173,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
+| [1927-sum-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1927-sum-game) |
 ## Zero-Sum Game
 |  |
 | ------- |
