@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0258-add-digits) |
+| [2069-walking-robot-simulation-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2069-walking-robot-simulation-ii) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Number Theory
 |  |
@@ -198,4 +199,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
+## Design
+|  |
+| ------- |
+| [2069-walking-robot-simulation-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2069-walking-robot-simulation-ii) |
 <!---LeetCode Topics End-->
