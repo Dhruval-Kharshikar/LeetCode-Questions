@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0024-swap-nodes-in-pairs) |
+| [0707-design-linked-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0707-design-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -202,5 +203,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0707-design-linked-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0707-design-linked-list) |
 | [2069-walking-robot-simulation-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2069-walking-robot-simulation-ii) |
 <!---LeetCode Topics End-->
