@@ -44,7 +44,7 @@ class Solution {
                     temp.append(sb.charAt(j));
                 }
                 
-                System.out.println(temp);
+                // System.out.println(temp);
 
                 if(str.length() != 0){
                     if(str.length() == temp.length()){
