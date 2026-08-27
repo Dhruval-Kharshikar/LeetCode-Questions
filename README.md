@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
+| [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
 | [0875-koko-eating-bananas](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0049-group-anagrams) |
+| [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0024-swap-nodes-in-pairs](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0024-swap-nodes-in-pairs) |
 | [0707-design-linked-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0707-design-linked-list) |
+| [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
 ## Recursion
 |  |
 | ------- |
