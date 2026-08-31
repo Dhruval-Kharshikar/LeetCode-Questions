@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
 | [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
+| [0867-transpose-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0074-search-a-2d-matrix) |
+| [0867-transpose-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1572-matrix-diagonal-sum) |
 ## Dynamic Programming
 |  |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0867-transpose-matrix) |
 | [2069-walking-robot-simulation-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2069-walking-robot-simulation-ii) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Number Theory
