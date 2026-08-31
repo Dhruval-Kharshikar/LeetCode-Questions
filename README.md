@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0328-odd-even-linked-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0707-design-linked-list) |
 | [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
+| [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Recursion
 |  |
 | ------- |
