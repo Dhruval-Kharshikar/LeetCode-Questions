@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0049-group-anagrams) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0485-max-consecutive-ones) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
 | [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
@@ -75,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
 | [0875-koko-eating-bananas](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0875-koko-eating-bananas) |
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0049-group-anagrams) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -187,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
 ## Bracket Sequences
 |  |
