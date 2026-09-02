@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0054-spiral-matrix) |
+| [0057-insert-interval](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
