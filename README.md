@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0284-peeking-iterator](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0284-peeking-iterator) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0454-4sum-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0454-4sum-ii) |
 | [0485-max-consecutive-ones](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0485-max-consecutive-ones) |
@@ -241,6 +242,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0284-peeking-iterator](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0284-peeking-iterator) |
 | [0707-design-linked-list](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0707-design-linked-list) |
 | [2069-walking-robot-simulation-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2069-walking-robot-simulation-ii) |
+## Iterator
+|  |
+| ------- |
+| [0284-peeking-iterator](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0284-peeking-iterator) |
 <!---LeetCode Topics End-->
