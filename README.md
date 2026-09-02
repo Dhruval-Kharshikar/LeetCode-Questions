@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
+| [0962-maximum-width-ramp](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
+| [0962-maximum-width-ramp](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Linked List
 |  |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
+| [0962-maximum-width-ramp](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -227,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
+| [0962-maximum-width-ramp](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 ## Design
 |  |
 | ------- |
