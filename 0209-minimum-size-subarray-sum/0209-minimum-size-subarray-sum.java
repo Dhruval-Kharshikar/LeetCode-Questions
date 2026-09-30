@@ -3,28 +3,19 @@ class Solution {
         
         int maxlength = Integer.MAX_VALUE;
 
-        int i = -1;
         int sum = 0;
         int left = 0;
-        int right = -1; 
 
-        while(i < nums.length){
-
+        for(int i=0; i<nums.length; i++){
+            sum += nums[i];
 
             if( sum >= target){
-                maxlength = Math.min(maxlength, right - left + 1);
-                sum -= nums[left];
-                left++;
-            }
-            else{
-                right++;
-                i++;
-                if( i >= nums.length){
-                    break;
+                while(sum >= target){
+                    maxlength = Math.min(maxlength, i - left + 1);
+                    sum -= nums[left];
+                    left++;
                 }
-                sum += nums[i];
             }
-            
         }
 
         if( maxlength > nums.length){
