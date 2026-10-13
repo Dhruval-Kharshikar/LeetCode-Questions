@@ -12,13 +12,10 @@ class Solution {
             weight = people[start] + people[end];
 
             if (weight <= limit) {
-                boats++;
                 start++;
-                end--;
-            } else {
-                boats++;
-                end--;
             }
+            boats++;
+            end--;
         }
 
         return boats;
