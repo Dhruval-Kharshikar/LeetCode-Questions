@@ -5,17 +5,17 @@ class Solution {
 
         for(int i = 0; i<m; i++){
 
-            String temp = "";
+            StringBuilder temp = new StringBuilder();
             for(int j=0; j<n; j++){
 
                 if( i == 0 || j == n - 1){
-                    temp += ".";
+                    temp.append('.');
                 }
                 else{
-                    temp += "#";
+                    temp.append("#");
                 }
             }
-            answer[i] = temp;
+            answer[i] = temp.toString();
         }
         return answer;
     }
