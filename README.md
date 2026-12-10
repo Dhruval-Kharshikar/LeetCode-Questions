@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 | [0284-peeking-iterator](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0284-peeking-iterator) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0454-4sum-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0454-4sum-ii) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0209-minimum-size-subarray-sum) |
+| [0239-sliding-window-maximum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 | [0912-sort-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -341,4 +344,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0197-rising-temperature) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
