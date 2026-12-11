@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0881-boats-to-save-people) |
+| [0904-fruit-into-baskets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0912-sort-an-array) |
 | [0962-maximum-width-ramp](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0962-maximum-width-ramp) |
 | [1004-max-consecutive-ones-iii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0454-4sum-ii) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
+| [0904-fruit-into-baskets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
@@ -234,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [0713-subarray-product-less-than-k](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0713-subarray-product-less-than-k) |
+| [0904-fruit-into-baskets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
