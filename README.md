@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0050-powx-n) |
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
+| [0231-power-of-two](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0258-add-digits) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0024-swap-nodes-in-pairs) |
 | [0050-powx-n](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0231-power-of-two) |
 ## Backtracking
 |  |
 | ------- |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
+| [0231-power-of-two](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0231-power-of-two) |
 ## Two Pointers
 |  |
 | ------- |
