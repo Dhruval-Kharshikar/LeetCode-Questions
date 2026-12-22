@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0057-insert-interval) |
 | [0059-spiral-matrix-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
 ## Sliding Window
 |  |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0231-power-of-two) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
