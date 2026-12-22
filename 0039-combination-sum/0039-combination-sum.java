@@ -19,7 +19,6 @@ class Solution {
         if(sum >= trg || idx >= arr.length){
             if(sum == trg){
                 list.add(new ArrayList<>(temp));
-                System.out.println(temp);
             }
             return;
         }
