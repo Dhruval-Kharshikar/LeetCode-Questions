@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0424-longest-repeating-character-replacement) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1927-sum-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1927-sum-game) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0817-linked-list-components](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0817-linked-list-components) |
 | [0904-fruit-into-baskets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0904-fruit-into-baskets) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
