@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0454-4sum-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0494-target-sum) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0494-target-sum) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
 ## Greedy
 |  |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
+| [0494-target-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0494-target-sum) |
 ## Sliding Window
 |  |
 | ------- |
@@ -395,4 +398,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0278-first-bad-version) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
