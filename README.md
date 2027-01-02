@@ -155,12 +155,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0042-trapping-rain-water) |
+| [0397-integer-replacement](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0397-integer-replacement) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0494-target-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0494-target-sum) |
 | [0877-stone-game](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0877-stone-game) |
 ## Greedy
 |  |
 | ------- |
+| [0397-integer-replacement](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0397-integer-replacement) |
 | [0410-split-array-largest-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0410-split-array-largest-sum) |
 | [0611-valid-triangle-number](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0881-boats-to-save-people) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0231-power-of-two) |
+| [0397-integer-replacement](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0397-integer-replacement) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Two Pointers
 |  |
@@ -406,4 +409,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0494-target-sum) |
+## Memoization
+|  |
+| ------- |
+| [0397-integer-replacement](https://github.com/Dhruval-Kharshikar/LeetCode-Questions/tree/master/0397-integer-replacement) |
 <!---LeetCode Topics End-->
